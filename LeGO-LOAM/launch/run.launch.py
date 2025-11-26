@@ -49,7 +49,8 @@ def generate_launch_description():
     executable='lego_loam_sr',
     output='screen',
     parameters=[config_file],
-    remappings=[('/lidar_points', '/velodyne_points')],
+    # remappings=[('/lidar_points', '/velodyne_points')], # das hier war original zeile
+    remappings=[('/rslidar_points', '/velodyne_points')],
   )
 
   # Rviz
